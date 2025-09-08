@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Texas Windows | Window Coverings, Blinds, Shades & Shutters</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Inter', sans-serif; color: #222; line-height: 1.7; }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      background: url('https://texaswindows.com/wp-content/uploads/2025/07/Smart-Design-Solutions-for-Everyday-Comfort-1.jpg') no-repeat center/cover;
+      height: 90vh; display: flex; align-items: center; justify-content: center;
+      text-align: center; color: #fff; padding: 0 20px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.8));
+    }
+    .hero-content {
+      position: relative; z-index: 2; max-width: 850px;
+    }
+    .hero h1 {
+      font-size: 3rem; font-weight: 700; margin-bottom: 15px;
+      color: #fff; text-shadow: 0 3px 8px rgba(0,0,0,0.8);
+    }
+    .hero p {
+      font-size: 1.3rem; margin-bottom: 25px; line-height: 1.6;
+      color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+    }
+    .hero .btn {
+      background: #004D99; color: #fff; padding: 14px 34px;
+      border-radius: 6px; text-decoration: none; font-weight: 600;
+      transition: background 0.3s ease;
+    }
+    .hero .btn:hover { background: #003366; }
+
+    /* SECTIONS BASE */
+    section { padding: 80px 20px; }
+    section h2, section h3 { font-weight: 700; }
+    section p { font-size: 1.05rem; margin-bottom: 18px; color: #444; }
+
+    /* COVER TYPES */
+    .cover-type {
+      display: flex; align-items: center; gap: 40px; flex-wrap: wrap; margin-bottom: 60px;
+    }
+    .cover-type:nth-child(even) .text { order: 2; }
+    .cover-type .image, .cover-type .text { flex: 1 1 350px; }
+    .cover-type .image img { width: 100%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    .cover-type .text h3 { font-size: 2rem; color: #004D99; margin-bottom: 15px; }
+    .cover-type .text a { color: #004D99; text-decoration: none; font-weight: 600; }
+    .cover-type .text a:hover { text-decoration: underline; }
+
+  /* CONTACT SECTION */
+.contact-section {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+.contact-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+.contact-section h2 {
+  color: #fff;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+.contact-section p {
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+  color: #ddd;
+}
+.contact-info p {
+  margin: 8px 0;
+}
+.contact-info a {
+  color: #00aaff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.contact-info a:hover {
+  text-decoration: underline;
+}
+.social-links {
+  margin-top: 20px;
+}
+.social-links a {
+  margin: 0 10px;
+  color: #00aaff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* LOCATIONS SECTION */
+.locations {
+  background: #eef4f9;
+  text-align: center;
+  padding: 80px 20px;
+}
+.locations-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.locations h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #004D99;
+  margin-bottom: 20px;
+}
+.locations .intro {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+.location-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+.loc-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.loc-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+.loc-card h4 {
+  color: #004D99;
+  margin-bottom: 8px;
+}
+.loc-card p {
+  color: #444;
+  font-size: 0.95rem;
+}
+.loc-card a {
+  color: #004D99;
+  font-weight: 600;
+  text-decoration: none;
+}
+.loc-card a:hover {
+  text-decoration: underline;
+}
+
+
+    /* MAP */
+    .map-section { background: #000; text-align: center; color: #fff; }
+    .map-section h2 { color: #fff; }
+    .map-section iframe { border-radius: 8px; box-shadow: 0 6px 14px rgba(0,0,0,0.6); }
+
+    /* FOOTER */
+    .footer { background: #00264d; color: #fff; padding: 20px; text-align: center; }
+    .footer p { margin: 0; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Transform Your Home with Premium Window Coverings</h1>
+      <p>Texas Windows offers blinds, shades, shutters, drapery, curtains, and screens that redefine modern window treatments with comfort, privacy, and timeless beauty.</p>
+      <a href="https://texaswindows.com/window-coverings/" class="btn">Explore Window Coverings</a>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section style="background:#fff;">
+    <h2>Why Window Coverings Are Essential</h2>
+    <p>Window coverings are more than decorative features — they play a vital role in energy efficiency, privacy, and interior comfort. At Texas Windows, our window treatments are designed to blend seamlessly with your home while delivering practical benefits that improve your everyday living.</p>
+    <p>From durable blinds and soft shades to traditional shutters, every option we provide is carefully selected to meet the needs of homeowners. With our expertise and trusted materials, we create spaces that are stylish, functional, and built to last.</p>
+  </section>
+
+  <!-- BLINDS -->
+  <section style="background:#f9fafb;">
+    <div class="cover-type">
+      <div class="image">
+        <img src="https://texaswindows.com/wp-content/uploads/2025/07/Window-Blinds-That-Redefine-Every-Room-1536x1152.jpg" alt="Window Blinds Texas Windows">
+      </div>
+      <div class="text">
+        <h3>Blinds</h3>
+        <p>Blinds are among the most flexible and affordable options for homeowners who want both style and control. At Texas Windows, our selection includes aluminum blinds, faux wood blinds, wood blinds, mini blinds, and advanced motorized blinds. Each type delivers its own balance of privacy, light control, and durability. Faux wood blinds are resistant to moisture, making them great for kitchens and bathrooms, while wood blinds add warmth and a classic touch to any interior. Motorized blinds offer modern convenience that lets you adjust lighting at the touch of a button.</p>
+        <p>Blinds remain one of the most popular <a href="https://texaswindows.com/window-coverings/window-blinds/">window coverings</a> for everyday living. They are easy to maintain, versatile for different spaces, and available in designs that suit every taste. Whether you want the sleek simplicity of aluminum or the timeless elegance of wood, Texas Windows ensures you get coverings that perform beautifully while looking great.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHADES -->
+  <section style="background:#fff;">
+    <div class="cover-type">
+      <div class="text">
+        <h3>Shades</h3>
+        <p>Shades are the perfect option for homeowners seeking comfort and sophistication. Texas Windows offers a wide variety including roller shades, solar shades, Roman shades, cellular shades, pleated shades, and woven wood shades. Each design has its purpose: blackout shades provide total darkness for restful nights, solar shades reduce glare while preserving outside views, and cellular shades improve insulation to cut down on energy costs. Roman shades bring elegance with fabric folds, while pleated and woven wood shades add texture and character to rooms.</p>
+        <p>Our collection of <a href="https://texaswindows.com/window-coverings/window-shades/">window shades</a> is built to match different styles and lifestyles. They are crafted with durable materials to last, while offering the functionality every homeowner needs. From sheer designs that let in natural light to dual shades that combine privacy with versatility, Texas Windows delivers coverings that keep homes stylish and efficient year-round.</p>
+      </div>
+      <div class="image">
+        <img src="https://texaswindows.com/wp-content/uploads/2025/07/Shades-Built-for-Comfort-and-Everyday-Living-e1751355795715.jpg" alt="Window Shades Texas Windows">
+      </div>
+    </div>
+  </section>
+
+  <!-- SHUTTERS -->
+  <section style="background:#f9fafb;">
+    <div class="cover-type">
+      <div class="image">
+        <img src="https://texaswindows.com/wp-content/uploads/2025/07/Window-Shutters-for-Timeless-Beauty-1536x1152.jpg" alt="Window Shutters Texas Windows">
+      </div>
+      <div class="text">
+        <h3>Shutters</h3>
+        <p>Shutters bring a timeless charm to homes, combining aesthetics with practicality. At Texas Windows, we offer plantation shutters, poly shutters, wood shutters, and custom-painted options. Plantation shutters are admired for their wide louvers and classic style, while poly shutters are extremely durable and moisture resistant, making them ideal for humid spaces. Wood shutters add richness and natural beauty, while custom-painted shutters allow homeowners to match their interiors perfectly. These options make shutters a strong choice for homeowners who want long-lasting coverings with curb appeal.</p>
+        <p>Our range of <a href="https://texaswindows.com/window-coverings/window-shutters/">window shutters</a> is crafted for durability and insulation. Shutters improve privacy, control natural light, and even reduce energy costs. Whether you’re updating a traditional space or adding character to a modern home, Texas Windows ensures your shutters deliver both beauty and performance for years to come.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRAPERY & CURTAINS -->
+  <section style="background:#fff;">
+    <div class="cover-type">
+      <div class="text">
+        <h3>Drapery & Curtains</h3>
+        <p>Drapery and curtains add softness, elegance, and character to any space. At Texas Windows, we provide grommet drapes, ripplefold drapery, lined drapes, motorized drapery, and custom designs tailored to your style. Drapes not only complete the look of a room but also improve insulation and reduce glare. Curtains, whether sheer or blackout, bring practical comfort with a decorative touch.</p>
+        <p>Our range of <a href="https://texaswindows.com/window-coverings/drapery-curtains/">drapery and curtains</a> is carefully crafted for durability and design. From luxurious fabrics to affordable options, each piece is made to fit your home perfectly. Whether you want blackout curtains for restful nights or airy sheers for living rooms, Texas Windows delivers coverings that enhance both function and beauty.</p>
+      </div>
+      <div class="image">
+        <img src="https://texaswindows.com/wp-content/uploads/2025/07/Craftsmanship-in-Every-Stitch-.jpg" alt="Drapery and Curtains Texas Windows">
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENS -->
+  <section style="background:#f9fafb;">
+    <div class="cover-type">
+      <div class="image">
+        <img src="https://texaswindows.com/wp-content/uploads/2025/07/Screen-Solutions-That-Fit-Your-Life-Perfectly-.jpg" alt="Screens Texas Windows">
+      </div>
+      <div class="text">
+        <h3>Screens</h3>
+        <p>Screens are a smart solution for enjoying fresh air while keeping insects and dust outside. At Texas Windows, we provide retractable screens, motorized screens, insect screens, and solar screens for windows and doors. Retractable screens offer flexibility, motorized options bring ease of use, and solar screens block harmful UV rays while lowering heat indoors.</p>
+        <p>Our <a href="https://texaswindows.com/window-coverings/window-screens/">window screens</a> are designed to fit seamlessly into your home without compromising views. They are easy to maintain, long-lasting, and available in different styles to match your lifestyle. Whether you need insect protection or energy-saving benefits, Texas Windows ensures your screen solutions are built for comfort and convenience.</p>
+        <p>Screens are more than just a barrier — they are a practical upgrade for everyday living. With options like insect screens, solar screens, and retractable or motorized models, Texas Windows helps homeowners enjoy fresh air without sacrificing comfort. These solutions reduce glare, block pests, and improve energy efficiency at the same time. Whether for doors or windows, our screens combine durability with design, making them an essential part of modern window coverings.</p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (mid position) -->
+  <section class="contact-section" style="background:#000; color:#fff; text-align:center; padding:80px 20px;">
+    <div class="contact-container" style="max-width:850px; margin:0 auto;">
+      <h2 style="color:#fff;">Contact Texas Windows</h2>
+      <p>Ready to upgrade your home with custom window coverings? Our team is here to answer your questions and provide a free estimate. From blinds to shutters, we deliver solutions that last.</p>
+      <p>With years of experience and a focus on quality, Texas Windows is trusted for professional service and reliable results. Let us help you create comfort and style in every room.</p>
+      <div class="contact-info" style="margin-top:20px;">
+        <p><strong>Phone:</strong> <a href="tel:4697713049" style="color:#00aaff;">469-771-3049</a></p>
+        <p><strong>Email:</strong> <a href="https://texaswindows.com/contact-us/" style="color:#00aaff;">Use Our Contact Form</a></p>
+        <p><strong>About Us:</strong> <a href="https://texaswindows.com/about-us/" style="color:#00aaff;">Learn More</a></p>
+        <p><strong>Free Estimate:</strong> <a href="https://texaswindows.com/request-a-free-estimate/" style="color:#00aaff;">Request Now</a></p>
+      </div>
+      <div class="social-links" style="margin-top:20px;">
+        <a href="https://www.facebook.com/texaswindows" style="color:#00aaff;">Facebook</a> |
+        <a href="https://www.instagram.com/texaswindows/" style="color:#00aaff;">Instagram</a> |
+        <a href="https://www.linkedin.com/company/texaswindowsdfw" style="color:#00aaff;">LinkedIn</a> |
+        <a href="https://www.houzz.com/professionals/window-sales-and-installation/texas-windows-pfvwus-pf~439721638" style="color:#00aaff;">Houzz</a> |
+        <a href="https://www.pinterest.com/texaswindowsdfw/" style="color:#00aaff;">Pinterest</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- LOCATIONS -->
+  <section class="locations" style="background:#eef4f9; text-align:center; padding:80px 20px;">
+    <div class="locations-container" style="max-width:1100px; margin:0 auto;">
+      <h2>Areas We Serve</h2>
+      <p class="intro">Texas Windows proudly delivers high-quality window coverings across North Texas. Explore how we serve your city with trusted solutions.</p>
+      <div class="location-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; margin-top:40px;">
+        
+        <div class="loc-card" style="background:#fff; padding:20px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.08); text-align:left;">
+          <h4 style="color:#004D99;">Little Elm, TX</h4>
+          <p>We provide <a href="https://texaswindows.com/little-elm-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Little Elm</a>, helping homeowners improve comfort and style.</p>
+        </div>
+
+        <div class="loc-card" style="background:#fff; padding:20px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.08); text-align:left;">
+          <h4 style="color:#004D99;">The Colony, TX</h4>
+          <p>Our team installs <a href="https://texaswindows.com/the-colony-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in The Colony</a>, trusted for both beauty and performance.</p>
+        </div>
+
+        <div class="loc-card">
+          <h4 style="color:#004D99;">Frisco, TX</h4>
+          <p>In Frisco, we deliver <a href="https://texaswindows.com/frisco-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Frisco</a> designed for modern living.</p>
+        </div>
+
+        <div class="loc-card">
+          <h4 style="color:#004D99;">Plano, TX</h4>
+          <p>Plano residents rely on us for <a href="https://texaswindows.com/plano-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Plano</a> that balance privacy and design.</p>
+        </div>
+
+        <div class="loc-card">
+          <h4 style="color:#004D99;">Prosper, TX</h4>
+          <p>We provide durable <a href="https://texaswindows.com/prosper-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Prosper</a>, tailored to each home’s needs.</p>
+        </div>
+
+        <div class="loc-card">
+          <h4 style="color:#004D99;">Celina, TX</h4>
+          <p>From blinds to shutters, our <a href="https://texaswindows.com/celina-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Celina</a> create timeless comfort and appeal.</p>
+        </div>
+
+        <div class="loc-card">
+          <h4 style="color:#004D99;">Coppell, TX</h4>
+          <p>We bring premium <a href="https://texaswindows.com/coppell-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Coppell</a>, improving energy efficiency and style.</p>
+        </div>
+
+        <div class="loc-card">
+          <h4 style="color:#004D99;">Lewisville, TX</h4>
+          <p>Texas Windows provides <a href="https://texaswindows.com/lewisville-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Lewisville</a> with a range of modern designs.</p>
+        </div>
+
+        <div class="loc-card">
+          <h4 style="color:#004D99;">Highland Village, TX</h4>
+          <p>Our <a href="https://texaswindows.com/highland-village-tx/window-coverings/" style="color:#004D99; font-weight:600;">window coverings in Highland Village</a> deliver elegance and long-lasting value for families.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map-section">
+    <div class="map-container">
+      <h2>Find Us on the Map</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3898.375032703515!2d-97.00983804985636!3d33.044329476633415!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c2de186c00001%3A0xdade9f68b1c49101!2sTexas%20Windows!5e1!3m2!1sen!2s!4v1757076692364!5m2!1sen!2s"
+        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- COPYRIGHT -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>© 2025 Texas Windows. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
